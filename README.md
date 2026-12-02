@@ -11,12 +11,14 @@ We currently have a functioning kernel, interrupt handling, memory management, a
 Development is ongoing, with work focused on process system standardization, filesystem reliability, shell functionality, userspace, and hardware support.
 
 # Website 
-[Visit the BeanieOS website](https://beanie-os.vercel.app/)
+[Visit the BeanieOS website](https://beanieos.onrender.com/)
 
 # Releases
 [View available releases](https://github.com/BeanieMen/BeanieOS/releases)
 
 # Demo
+<img width="2880" height="1800" alt="image" src="https://cdn.hackclub.com/01a2357e-2fad-756f-a9c9-379f2f741633/image.png" />
+
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/ebbefe71-3864-4fa5-b296-5402ee7dad83" />
 
 <img width="2880" height="1800" alt="image" src="https://cdn.hackclub.com/01a0e5f6-27a4-76de-b3a3-b6c8b90f4841/WhatsApp%20Image%202026-09-28%20at%2006.06.57.jpeg" />
